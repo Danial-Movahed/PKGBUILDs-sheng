@@ -1,6 +1,6 @@
 # From map220v
 
-pkgbase=linux-firmware-sheng
+pkgname=linux-firmware-sheng
 
 _srcdir="sheng-firmware-$_commit"
 pkgver=20250603
@@ -20,7 +20,7 @@ options=(
 _commit="92c49abb2da9f325e8385ca6f0ad1fb39608af7b"
 
 source=(
-    "$pkgbase-$pkgver.tar.gz::$url/archive/$_commit.tar.gz"
+    "$pkgname-$pkgver.tar.gz::$url/archive/$_commit.tar.gz"
 )
 
 sha512sums=(
