@@ -49,15 +49,7 @@ build() {
 _package() {
   pkgdesc="The Linux Kernel and modules - ${_desc}"
   depends=(    
-  	'linux-firmware-sheng-adreno'
-    'linux-firmware-sheng-adsp'
-    'linux-firmware-sheng-cdsp'
-    'linux-firmware-sheng-awinic'
-    'linux-firmware-sheng-nuvolta'
-    'linux-firmware-sheng-novatek'
-    'linux-firmware-sheng-hexagonfs'
-    'linux-firmware-sheng-slpi'
-    'linux-firmware-sheng-venus'
+  	'linux-firmware-sheng'
     'coreutils'
     'linux-firmware'
     'linux-firmware-qcom'

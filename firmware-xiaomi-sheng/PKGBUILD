@@ -1,0 +1,38 @@
+# From map220v
+
+pkgbase=linux-firmware-sheng
+
+_srcdir="sheng-firmware-$_commit"
+pkgver=20250603
+pkgrel=1
+pkgdesc="Firmware files for Xiaomi Pad 6s pro (sheng)"
+url="https://github.com/map220v/sheng-firmware/"
+arch=('any')
+license=('custom')
+makedepends=(
+    git
+)
+options=(
+    !strip
+    !debug
+)
+
+_commit="92c49abb2da9f325e8385ca6f0ad1fb39608af7b"
+
+source=(
+    "$pkgbase-$pkgver.tar.gz::$url/archive/$_commit.tar.gz"
+)
+
+sha512sums=(
+    '228c17bce19d95420f717f06aed8cf64b2e02afd164473e02d44033b89df19f2ac9e6d237ff60d7a250a6098e1803e7db1b1d0e2a47617cf8aaf7424ce6c4a53'
+)
+
+_srcdir="sheng-firmware-$_commit"
+
+package() {
+    pkgdesc="Firmware files for Xiaomi Pad 6s pro (sheng)"
+    license=('custom')
+
+    find "$srcdir/$_srcdir" -type f -exec install -Dm 755 "{}" "$pkgdir/usr/lib/firmware/{}" \;
+}
+
